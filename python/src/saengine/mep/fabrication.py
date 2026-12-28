@@ -114,7 +114,7 @@ def parse_options(text: str | None) -> FabricationOptions:
 
 
 def _table() -> Any:
-    from saengine.mep.code_pack import table
+    from saengine.services.code_pack import table
 
     return table("mepFabrication")
 
@@ -127,7 +127,7 @@ def pipe_spacing(
     value = (own.vertical if vertical else own.horizontal) if own else None
     if value:
         return value, "project (07 MEP/fabrication.json)"
-    from saengine.mep.code_pack import code_name
+    from saengine.services.code_pack import code_name
 
     found = _table()
     if found is None:
@@ -148,7 +148,7 @@ def duct_spacing(size: float, options: FabricationOptions) -> tuple[float | None
     own = options.spacings.get("duct")
     if own and own.horizontal:
         return own.horizontal, "project (07 MEP/fabrication.json)"
-    from saengine.mep.code_pack import code_name
+    from saengine.services.code_pack import code_name
 
     found = _table()
     if found is None or not found.ductSupports:
@@ -553,7 +553,7 @@ def fabrication(
             if own and own.horizontal:
                 spacing, source = own.horizontal, "project (07 MEP/fabrication.json)"
             elif table is not None and table.fireMains is not None and table.fireMains.spacing:
-                from saengine.mep.code_pack import code_name
+                from saengine.services.code_pack import code_name
 
                 spacing = table.fireMains.spacing
                 source = f"{code_name()} {table.clauses.get('fireMains', '')}".strip()
