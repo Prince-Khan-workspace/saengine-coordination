@@ -11,10 +11,8 @@ import pytest
 from saengine.fem.derive import CASES as MODEL_CASES
 from saengine.library.bim import BuildingModel
 from saengine.library.mep import Equipment, MepModel
-from saengine.mep.geometry import bounded_id
 from saengine.mep.loads import (
     G,
-    analysis_openings,
     bay_of,
     contents_case,
     edge_shares,
@@ -23,8 +21,9 @@ from saengine.mep.loads import (
     heavy_on_slab,
     impact_percent,
     plinth_weight,
-    with_mep_openings,
 )
+from saengine.services.geometry import bounded_id
+from saengine.services.openings import analysis_openings, with_mep_openings
 
 # A 4 x 4 m slab at L1 (+3.0 m) meshed as 2 x 2 four-node shells of 2 m.
 BUILDING = BuildingModel.model_validate(
