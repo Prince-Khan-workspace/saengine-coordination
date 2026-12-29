@@ -1,0 +1,8 @@
+{
+	"calls": [
+		["mep/coordinate", {}],
+		["mep/exportBcf", { "path": "$OUT/issues.bcfzip" }],
+		["mep/importBcf", { "path": "$OUT/issues.bcfzip" }],
+		["mep/importIfc", { "path": "$ROOT/11 Exports/model.ifc" }]
+	]
+}

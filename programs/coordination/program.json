@@ -1,0 +1,89 @@
+{
+	"id": "coordination",
+	"name": "SAEngine Coordination",
+	"version": "0.1.0",
+	"product": {
+		"nameShort": "SAEngine Coordination",
+		"nameLong": "SAEngine Coordination",
+		"applicationName": "saengine-coordination",
+		"dataFolderName": ".saengine-coordination",
+		"sharedDataFolderName": ".saengine-coordination-shared",
+		"serverApplicationName": "saengine-coordination-server",
+		"serverDataFolderName": ".saengine-coordination-server",
+		"tunnelApplicationName": "saengine-coordination-tunnel",
+		"urlProtocol": "saengine-coordination",
+		"win32MutexName": "saengine-coordination",
+		"win32DirName": "SAEngine Coordination",
+		"win32NameVersion": "SAEngine Coordination",
+		"win32RegValueName": "SAEngineCoordination",
+		"win32AppUserModelId": "SAEngine.Coordination",
+		"win32ShellNameShort": "SAEngine Coordination",
+		"win32TunnelServiceMutex": "saengine-coordination-tunnelservice",
+		"win32TunnelMutex": "saengine-coordination-tunnel",
+		"win32x64AppId": "{{834EC184-6AEE-4C21-9FB0-D8FAF11610F5}",
+		"win32arm64AppId": "{{C9D87508-0770-4D8F-A98A-B780C8091B25}",
+		"win32x64UserAppId": "{{87785680-D9B1-49D8-808D-B74B18726A16}",
+		"win32arm64UserAppId": "{{9B71F7A8-D639-4FE3-8C6D-47EE4601E2CC}",
+		"darwinBundleIdentifier": "org.saengine.coordination",
+		"linuxDesktopName": "org.saengine.SAEngineCoordination",
+		"linuxIconName": "saengine-coordination",
+		"licenseUrl": "https://github.com/Prince-Khan-workspace/saengine-coordination/blob/main/LICENSE",
+		"serverLicenseUrl": "https://github.com/Prince-Khan-workspace/saengine-coordination/blob/main/LICENSE",
+		"reportIssueUrl": "https://github.com/Prince-Khan-workspace/saengine-coordination/issues/new",
+		"saengineProgram": {
+			"id": "coordination",
+			"name": "SAEngine Coordination",
+			"parts": ["mep"],
+			"homePart": "mep"
+		},
+		"saengineUpdate": {
+			"releasesUrl": "https://api.github.com/repos/Prince-Khan-workspace/saengine-coordination/releases?per_page=20",
+			"setupName": "SAEngine-Coordination"
+		},
+		"saengineSetup": {
+			"homeUrl": "https://github.com/Prince-Khan-workspace/saengine-coordination",
+			"fileTypes": false
+		}
+	},
+	"python": {
+		"project": "pyproject.toml",
+		"modules": [
+			"saengine.rpc.server",
+			"saengine.rpc.shared",
+			"saengine.rpc.programs.coordination",
+			"saengine.store.service",
+			"saengine.library.mep",
+			"saengine.mep.ids",
+			"saengine.mep.fabrication",
+			"opensees_studio.core",
+			"pydantic",
+			"pygls",
+			"numpy",
+			"shapely",
+			"pyproj",
+			"dulwich",
+			"ifcopenshell",
+			"sectionproperties",
+			"concreteproperties",
+			"wntr",
+			"networkx",
+			"ezdxf",
+			"openseespy.opensees",
+			"h5py"
+		]
+	},
+	"viewers": [],
+	"extensions": [
+		"configuration-editing",
+		"json",
+		"json-language-features",
+		"markdown-basics",
+		"markdown-language-features",
+		"media-preview",
+		"saengine-language-pack-bn",
+		"search-result",
+		"theme-defaults",
+		"theme-saengine",
+		"theme-seti"
+	]
+}
